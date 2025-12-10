@@ -1,0 +1,21 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "web_3_final API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/publishers": {
+      "get": { "summary": "List publishers" },
+      "post": { "summary": "Create a publisher" }
+    },
+    "/api/games": {
+      "get": { "summary": "List games" },
+      "post": { "summary": "Create a game" }
+    },
+    "/api/reviews": {
+      "get": { "summary": "List reviews" },
+      "post": { "summary": "Create a review" }
+    }
+  }
+}
